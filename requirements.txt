@@ -1,0 +1,2 @@
+# External system monitoring library required for hardware data retrieval
+psutil>=5.9.0
